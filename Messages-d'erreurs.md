@@ -1,5 +1,3 @@
-Liste des messages d'erreur
-
 | Code  | Message | Description |
 | ------------- | ------------- | ------------- |
 | 0xA001 | Impossible de traiter les messages avec le topic 'XXX'. | Le topic attendu est 'd2l_update' et sa charge utile doit être les données envoyés par le D2L via une node tcp in. |
