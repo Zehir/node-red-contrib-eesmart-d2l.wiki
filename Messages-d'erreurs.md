@@ -1,7 +1,7 @@
 Liste des messages d'erreur
 
-| Code  | Message | Description|
-| ------------- | ------------- |
+| Code  | Message | Description |
+| ------------- | ------------- | ------------- |
 | 0xA001 | Impossible de traiter les messages avec le topic 'XXX'. | Le topic attendu est 'd2l_update' et sa charge utile doit être les données envoyés par le D2L via une node tcp in. |
 | 0xA002 |  |  |
 | 0xA003 | L'ID du D2L ne correspond pas, reçu 'XXXX' and attendu 'YYYY'. | L'ID YYYY as été configuré mais le D2L s'est annoncé avec l'ID XXXX. Vérifiez qu'il ne manque pas un 0 au début de l'ID. |
